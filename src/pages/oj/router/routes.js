@@ -177,5 +177,13 @@ export default [
     path: '*',
     meta: {title: '404'},
     component: NotFound
+  },
+
+  // Aichat
+  {
+    path: '/chat',
+    name: 'chat',
+    meta: {title: 'AI Chat'},
+    component: () => import('@oj/views/chat/Chat.vue')
   }
 ]
